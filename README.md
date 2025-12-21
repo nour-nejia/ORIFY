@@ -613,7 +613,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Authors
 
-- **Your Name** - *Initial work*
+- **YNour Nejia Slim , Rayen Hanafi , Sonia Mejri , Zaineb Kchaou , Mariem Daoud** - 
 
 ---
 
@@ -628,7 +628,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-For support, email support@example.com or open an issue in the repository.
+For support, email nournejia.slim.com or open an issue in the repository.
 
 ---
 
